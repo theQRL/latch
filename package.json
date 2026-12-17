@@ -41,7 +41,7 @@
     "vue": "3.5.43"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.5.3",
+    "@capacitor/cli": "8.7.1",
     "@playwright/test": "1.62.1",
     "@tailwindcss/postcss": "4.3.3",
     "@vitejs/plugin-vue": "6.0.8",
