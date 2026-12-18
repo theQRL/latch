@@ -36,7 +36,7 @@
     "buffer": "6.0.3",
     "events": "3.3.0",
     "html5-qrcode": "2.3.9",
-    "lucide-vue-next": "0.468.0",
+    "lucide-vue-next": "1.0.0",
     "qrcode": "1.5.4",
     "vue": "3.5.47"
   },
