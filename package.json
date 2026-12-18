@@ -27,7 +27,7 @@
     "@capacitor/filesystem": "8.1.6",
     "@capacitor/ios": "8.7.1",
     "@capacitor/network": "8.0.1",
-    "@capacitor/preferences": "8.0.1",
+    "@capacitor/preferences": "9.0.2",
     "@capacitor/share": "8.0.3",
     "@noble/hashes": "2.5.0",
     "@theqrl/wallet.js": "6.4.0",
