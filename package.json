@@ -39,7 +39,7 @@
     "html5-qrcode": "2.3.9",
     "lucide-vue-next": "1.0.0",
     "qrcode": "1.5.4",
-    "vue": "3.5.47"
+    "vue": "3.5.48"
   },
   "devDependencies": {
     "@capacitor/cli": "8.7.1",
