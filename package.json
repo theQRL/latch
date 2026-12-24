@@ -29,7 +29,7 @@
     "@capacitor/network": "8.0.1",
     "@capacitor/preferences": "8.0.1",
     "@capacitor/share": "8.0.3",
-    "@noble/hashes": "2.5.0",
+    "@noble/hashes": "2.5.1",
     "@theqrl/wallet.js": "6.4.0",
     "@theqrl/web3-qrl-accounts": "6.1.0",
     "aes-js": "3.1.2",
